@@ -76,9 +76,10 @@ The dataset includes the following columns:
 
 ## Project Files
 
-- Power BI dashboard screenshots
-- SQL analysis queries
-- Project documentation and analysis booklet
+- [SQL Analysis Queries](Sales_Analysis_Queries.sql)
+- [Project Documentation (PDF)](Sales_Performance_Project_Booklet.pdf)
+- [Power BI Dashboard 1](Dashboard_1.PNG)
+- [Power BI Dashboard 2](Dashboard_2.PNG)
 
 
 ## Conclusion
